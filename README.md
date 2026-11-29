@@ -1,8 +1,10 @@
-# Home Assistant projects and integrations
+# Home Assistant projects
 
-Engineering reference collection from [esp32.co.uk](https://esp32.co.uk/?utm_source=github&utm_medium=referral&utm_campaign=technical_library). This index contains 285 published guides selected by WordPress category and/or title as of 29 November 2026. Full diagrams, context, hardware requirements and instructions remain in the linked articles.
+Getting hardware to appear in Home Assistant is only half the job. The guides here cover local integrations, sensors, dashboards and automations, including the practical differences between cloud and local control.
 
-## Browse the guides
+Full tutorials, wiring diagrams and explanations are on [esp32.co.uk](https://esp32.co.uk/?utm_source=github&utm_medium=referral&utm_campaign=technical_library).
+
+## Home Assistant guides
 
 - [2-Bay vs 4-Bay vs 6-Bay NAS: Which Size Should You Buy?](https://esp32.co.uk/2-bay-vs-4-bay-vs-6-bay-nas-which-size-should-you-buy/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
 - [2.5GbE vs 10GbE at Home: Is the Upgrade Worth It?](https://esp32.co.uk/2-5gbe-vs-10gbe-at-home-is-the-upgrade-worth-it/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
@@ -290,11 +292,7 @@ Engineering reference collection from [esp32.co.uk](https://esp32.co.uk/?utm_sou
 - [XIAO ESP32-C6 Pinout: GPIO, I²C, Battery & ESPHome](https://esp32.co.uk/seeed-xiao-esp32-c6-pinout-battery-power-esphome/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
 - [Your First Home Lab: A Complete NAS, Mini PC, Switch and UPS Build](https://esp32.co.uk/your-first-home-lab-a-complete-nas-mini-pc-switch-and-ups-build/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
 
-## Using the resources
-
-Check the exact board, component version, voltage levels and software versions in each guide. Examples and extracted snippets are not necessarily standalone programs or independently validated. For mains equipment, batteries and moving machinery, use appropriate independent safety protection and qualified installation.
-
-## Related repositories
+## Other projects
 
 - [ESP32 boards, pinouts and hardware reference](https://github.com/esp32-uk/esp32-pinouts)
 - [STM32 examples and peripheral programming](https://github.com/esp32-uk/stm32-examples)
@@ -305,4 +303,4 @@ Check the exact board, component version, voltage levels and software versions i
 - [ESPHome configurations](https://github.com/esp32-uk/esphome-projects)
 - [Complete website catalogue](https://github.com/esp32-uk/esphome-projects/blob/main/docs/website-catalog.md)
 
-Corrections are welcome through GitHub issues. Include relevant hardware and version information. Never submit credentials.
+Found an error or have something useful to add? Open an issue.
